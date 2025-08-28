@@ -1,0 +1,13 @@
+
+Building your own Database Agent
+
+While building RAG you typically have several options
+
+	- RAG to SQL database via Azure OpenAI Assistants API
+
+	- RAG to SQL database via Azure OpenAI Function Calling
+
+	- RAG to SQL database via Native Database API
+
+	- RAG to SQL database (or CSV dumps) via Langchain Agents
+
